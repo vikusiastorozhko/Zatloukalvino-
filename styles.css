@@ -20,3 +20,4 @@
 .vineyard-card p{max-width:29ch;font-size:18px;line-height:1.6}@media(max-width:850px){.vineyard-card p{max-width:36ch;font-size:17px}}
 .vineyards{background:linear-gradient(rgba(245,241,232,.88),rgba(245,241,232,.91)),url('assets/vinobraní-pozadi.jpg') center 58%/cover no-repeat}
 .vineyards{background:linear-gradient(rgba(245,241,232,.72),rgba(245,241,232,.77)),url('assets/vinobraní-pozadi.jpg') center 58%/cover no-repeat}.about-intro{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:5vw}.about-mark img{width:min(100%,520px)}@media(max-width:850px){.about-intro{grid-template-columns:1fr}.about-mark img{width:min(100%,370px)}}
+.about-intro{background:#f5eddf;box-shadow:0 0 0 100vmax #f5eddf;clip-path:inset(0 -100vmax)}
