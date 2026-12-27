@@ -12,3 +12,4 @@
 .home-hero .hero-quote{margin-left:clamp(100px,25vw,420px)}@media(max-width:850px){.home-hero .hero-quote{margin-left:clamp(40px,12vw,110px)}}
 .links{font-size:13px;gap:22px}@media(max-width:850px){.links{font-size:11px;gap:10px 14px}}
 .home-hero .hero-quote{margin-left:0}@media(max-width:850px){.home-hero .hero-quote{margin-left:0}}
+.home-hero{padding-bottom:18px}@media(max-width:850px){.home-hero{padding-bottom:16px}}
