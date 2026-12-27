@@ -11,3 +11,4 @@
 .home-hero .hero-quote{margin-left:clamp(35px,8vw,130px)}.home-hero .hero-quote h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(23px,2.6vw,35px);font-weight:400;letter-spacing:.015em}.home-hero .hero-quote p{font-family:Georgia,'Times New Roman',serif;font-size:15px}@media(max-width:850px){.home-hero .hero-quote{margin-left:clamp(12px,5vw,36px)}.home-hero .hero-quote h1{font-size:clamp(22px,5vw,30px)}}
 .home-hero .hero-quote{margin-left:clamp(100px,25vw,420px)}@media(max-width:850px){.home-hero .hero-quote{margin-left:clamp(40px,12vw,110px)}}
 .links{font-size:13px;gap:22px}@media(max-width:850px){.links{font-size:11px;gap:10px 14px}}
+.home-hero .hero-quote{margin-left:0}@media(max-width:850px){.home-hero .hero-quote{margin-left:0}}
