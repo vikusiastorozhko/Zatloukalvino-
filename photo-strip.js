@@ -1,6 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const strip = document.querySelector('.photo-strip');
-  if (!strip) return;
+  document.querySelectorAll('.photo-strip').forEach(strip => {
   const track = strip.querySelector('.photo-strip__track');
   const copies = strip.querySelector('.photo-strip__copies');
   track.querySelectorAll(':scope > img').forEach(image => {
@@ -13,5 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const paused = strip.classList.toggle('is-paused');
     toggle.setAttribute('aria-pressed', String(paused));
     toggle.textContent = paused ? 'Spustit fotografie' : 'Zastavit fotografie';
+  });
   });
 });
