@@ -43,3 +43,4 @@
 @media(min-width:851px){#nakine .nakine-layout>.copy{width:min(560px,45%)}}
 @media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:4%}}
 @media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:calc(4% + 19px)}}
+@media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:calc(4% + 8px)}}
