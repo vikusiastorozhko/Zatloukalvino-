@@ -41,3 +41,4 @@
 .cellar-feature{margin-bottom:170px}@media(max-width:850px){.cellar-feature{margin-bottom:135px}}
 @media(min-width:851px){#nakine.onepage-section{padding-right:0}#nakine .nakine-layout>.copy{width:min(500px,38%);padding:clamp(30px,4vw,60px)}}
 @media(min-width:851px){#nakine .nakine-layout>.copy{width:min(560px,45%)}}
+@media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:4%}}
