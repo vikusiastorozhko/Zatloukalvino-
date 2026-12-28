@@ -65,3 +65,4 @@ body:has(.closing-banner)>footer.site-footer{background:#162e24}
 .contact-page footer.site-footer{display:block;padding:60px 8% 25px;background:#162e24;color:#fff;text-transform:none;letter-spacing:normal;font:400 15px/1.7 'DM Sans',sans-serif}@media(max-width:850px){.contact-page footer.site-footer{padding:45px 7% 25px}}
 .contact-page footer.site-footer{background:rgba(22,46,36,.82)}
 .closing-banner{background:linear-gradient(90deg,rgba(18,12,9,.56),rgba(18,12,9,.08)),url('assets/zaver-logo-sklep.png') center/cover no-repeat}
+.closing-banner{min-height:480px;padding-top:55px;padding-bottom:390px}body:has(.closing-banner)>footer.site-footer{margin-top:-330px;min-height:330px}@media(max-width:850px){.closing-banner{min-height:0;padding-top:45px;padding-bottom:740px}body:has(.closing-banner)>footer.site-footer{margin-top:-700px;min-height:700px}}
