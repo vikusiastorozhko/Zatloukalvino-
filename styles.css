@@ -31,3 +31,4 @@
 .home-logo img{object-fit:contain;filter:none;border-radius:0}
 .cellar-feature{margin-bottom:0}.cellar-feature + #nakine{padding-top:210px}@media(max-width:850px){.cellar-feature{margin-bottom:0}.cellar-feature + #nakine{padding-top:150px}}
 .about-intro{background:#f7efe7;box-shadow:0 0 0 100vmax #f7efe7}
+.about-intro{max-width:none;padding-left:max(8%,calc((100% - 1180px)/2 + 8%));padding-right:max(8%,calc((100% - 1180px)/2 + 8%));box-shadow:none;clip-path:none}.about-mark{visibility:visible}.about-mark img{display:block;opacity:1;visibility:visible}@media(max-width:850px){.about-intro{padding-left:7%;padding-right:7%}}
