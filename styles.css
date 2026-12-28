@@ -29,3 +29,4 @@
 .wine-feature{overflow:visible;margin-bottom:70px}.wine-feature__content{transform:translateY(90px)}@media(max-width:850px){.wine-feature{margin-bottom:45px}.wine-feature__content{transform:translateY(70px)}}
 .wine-feature{margin-bottom:110px}.wine-feature__content{transform:translateY(120px)}@media(max-width:850px){.wine-feature{margin-bottom:80px}.wine-feature__content{transform:translateY(95px)}}
 .home-logo img{object-fit:contain;filter:none;border-radius:0}
+.cellar-feature{margin-bottom:0}.cellar-feature + #nakine{padding-top:210px}@media(max-width:850px){.cellar-feature{margin-bottom:0}.cellar-feature + #nakine{padding-top:150px}}
