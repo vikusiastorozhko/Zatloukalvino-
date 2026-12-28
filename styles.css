@@ -44,3 +44,4 @@
 @media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:4%}}
 @media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:calc(4% + 19px)}}
 @media(min-width:851px){#nakine .nakine-layout>.copy{margin-right:calc(4% + 8px)}}
+#nakine .button{background:transparent;color:#66502f;border:1px solid #aa8b5a;padding:14px 26px;letter-spacing:.14em;transition:background .2s,color .2s}#nakine .button:hover,#nakine .button:focus-visible{background:#aa8b5a;color:#fff}
