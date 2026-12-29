@@ -99,3 +99,9 @@ body.product-detail-page:has(#product-detail) .nav{background:linear-gradient(18
   body:not(.gallery-page):not(.contact-page) .closing-banner{min-height:360px;padding:45px 7% 40px;background-color:#151713;background-image:linear-gradient(to bottom,rgba(18,25,21,.25),#151713 100%),url('assets/sauvignon-pavlov-hero.png');background-size:100% 100%,100% auto;background-position:center,center top;background-repeat:no-repeat}
   body:has(.closing-banner)>footer.site-footer,.gallery-page footer.site-footer{background-color:#162e24;background-image:linear-gradient(rgba(12,30,22,.86),rgba(12,30,22,.94)),url('assets/zaver-logo-sklep.png');background-size:100% 100%,100% auto;background-position:center,center top;background-repeat:no-repeat}
 }
+@media(max-width:850px){
+  .home-hero{height:auto;min-height:620px;min-height:85svh;padding:130px 16px 22px;background:linear-gradient(90deg,rgba(18,25,21,.68),rgba(18,25,21,.1)),url('assets/sauvignon-pavlov-hero.png') 72% center/cover no-repeat}
+  .gallery-hero{min-height:220px;padding:135px 7% 25px;background:linear-gradient(90deg,rgba(18,18,14,.68),rgba(18,18,14,.15)),url('assets/hlavicka-proud-vina.png') right center/cover no-repeat}
+  body:not(.gallery-page):not(.contact-page) .closing-banner{min-height:320px;padding:45px 7% 40px;background:linear-gradient(90deg,rgba(18,25,21,.83),rgba(18,25,21,.12)),url('assets/sauvignon-pavlov-hero.png') 72% center/cover no-repeat}
+  body:has(.closing-banner)>footer.site-footer,.gallery-page footer.site-footer{background:linear-gradient(rgba(12,30,22,.86),rgba(12,30,22,.9)),url('assets/zaver-logo-sklep.png') center/cover no-repeat}
+}
