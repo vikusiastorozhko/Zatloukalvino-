@@ -92,3 +92,10 @@ body.product-detail-page:has(#product-detail) .nav{background:linear-gradient(18
   body:has(.closing-banner)>footer.site-footer{position:relative;margin-top:0;min-height:0;padding:40px 7% 25px;background:linear-gradient(rgba(12,30,22,.86),rgba(12,30,22,.86)),url('assets/sauvignon-pavlov-hero.png') 65% center/auto 100% no-repeat;background-color:#162e24}
   .site-footer__grid{gap:20px}.site-footer__grid>div+div{padding-top:20px}.site-footer a{overflow-wrap:anywhere}.site-footer__bottom{margin-top:25px}
 }
+@media(max-width:850px){
+  .home-hero{min-height:0;height:auto;padding:0 16px 24px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;background-color:#151713;background-image:linear-gradient(to bottom,transparent 0%,rgba(15,18,14,.18) 35%,#151713 100%),url('assets/sauvignon-pavlov-hero.png');background-size:100% 100%,100% auto;background-position:center,center 105px;background-repeat:no-repeat;min-height:clamp(440px,115vw,560px)}
+  .home-hero .hero-quote{margin-top:auto}
+  .gallery-hero{min-height:230px;padding:145px 7% 25px;background-color:#1b1712;background-image:linear-gradient(to bottom,rgba(18,18,14,.35),rgba(18,18,14,.55)),url('assets/hlavicka-proud-vina.png');background-size:100% 100%,100% auto;background-position:center,center 75px;background-repeat:no-repeat}
+  body:not(.gallery-page):not(.contact-page) .closing-banner{min-height:360px;padding:45px 7% 40px;background-color:#151713;background-image:linear-gradient(to bottom,rgba(18,25,21,.25),#151713 100%),url('assets/sauvignon-pavlov-hero.png');background-size:100% 100%,100% auto;background-position:center,center top;background-repeat:no-repeat}
+  body:has(.closing-banner)>footer.site-footer,.gallery-page footer.site-footer{background-color:#162e24;background-image:linear-gradient(rgba(12,30,22,.86),rgba(12,30,22,.94)),url('assets/zaver-logo-sklep.png');background-size:100% 100%,100% auto;background-position:center,center top;background-repeat:no-repeat}
+}
